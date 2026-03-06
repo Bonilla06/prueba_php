@@ -2,7 +2,7 @@
 
 include_once ("conexion.php");
 
-class Usuarios {
+class Usuario {
     private $id;
     private $nombre;  
     private $apellido;
@@ -11,7 +11,7 @@ class Usuarios {
     private $telefono;
     private $numero_ficha;
     private $cedula;
-    private $contraseña;
+    private $contrasena;
     private $con;
 
      public function __construct() {
@@ -26,7 +26,7 @@ class Usuarios {
 
 }
 
-$miniUsuario = new Usuarios();
-$miniUsuario->listar();
+//$miniUsuario = new Usuario();
+//$miniUsuario->listar();
 
 ?>

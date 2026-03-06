@@ -1,6 +1,6 @@
 <?php
 include_once("controlador/controlador.php");
-include_once("controlador/enrrutador.php");
+include_once("controlador/enrutador.php");
 ?>
 
 <!DOCTYPE html>
@@ -15,12 +15,15 @@ include_once("controlador/enrrutador.php");
     <nav>
         <ul>
             <li><a href="index.php">Inicio</a></li>
-            <li><a href="">Registrar</a></li>
+            <li><a href="?carga=crear">Registrar</a></li>
         </ul>
         </nav>
     <?php
-       $enrrutador = new Enrrutador();
-       $enrrutador->cargarVista("crear");
+       $enrutador = new enrutador();
+       if ($enrutador->validarVista($_GET) == "cargar") {
+           $enrutador->cargarVista($_GET["cargar"]);
+       } 
+       
     ?>
 </body>
 </html>
