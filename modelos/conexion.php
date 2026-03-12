@@ -17,23 +17,21 @@
             if (mysqli_errno($this->con)) {
                 echo "Error al conectar a $this->db: " . mysqli_error($this->con);
             } else {
-                echo "Conexión exitosa a $this->db";
+                //echo "Conexión exitosa a $this->db";
             }
 
         } 
         
-        public function consultaSimple($sql) {
-           mysqli_query($this->con, $sql);
+        public function consultaSimple($sql){
+            mysqli_query($this->con, $sql);
         }
 
-        public function consultaRetorno($sql) {
-            $result = mysqli_query($this->con, $sql);
+        public function consultaRetorno($sql){
+            return mysqli_query($this->con, $sql);
         }
 
 
+    } // Finalizacion de la clase conexion
 
-    }
-
-$miconexion = new conexion();
-
+    // $miConexion = new Conexion(); 
 ?>
