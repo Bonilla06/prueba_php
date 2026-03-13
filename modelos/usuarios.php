@@ -44,5 +44,35 @@ class Usuario {
             return false;
         }
     }
+
+    public function consultar(){
+        $sql = "SELECT * FROM usuarios WHERE id = $this->id";
+        $resultado = $this->con->consultaRetorno($sql);
+        $registro= mysqli_fetch_assoc( $resultado );
+
+        $this->id = $registro["id"];
+        $this->cedula = $registro["cedula"];
+        $this->nombre = $registro["nombre"];
+        $this->apellido = $registro["apellido"];
+        $this->contrasena = $registro["contrasena"];
+        $this->correo = $registro["correo"];
+        $this->direccion = $registro["direccion"];
+        $this->telefono = $registro["telefono"];
+
+        return $registro;
+
+    }
+
+    public function eliminar(){
+    $sql = "DELETE FROM usuarios WHERE id = $this->id";
+    $this->con->consultaSimple($sql);
+
+    }
+
+    public function editar(){
+        $sql = "UPDATE usuarios SET cedula='$this->cedula', nombre='$this->nombre', apellido='$this->apellido', contrasena='$this->contrasena', correo='$this->correo', direccion='$this->direccion', telefono='$this->telefono' WHERE id = $this->id";
+        $this->con->consultaSimple($sql);
+    }
+
 }
 ?>
