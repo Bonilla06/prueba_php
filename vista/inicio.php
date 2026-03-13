@@ -2,7 +2,7 @@
 
 <?php
     $controlador = new controladorUsuario();
-    $resultado = $controlador->listar();
+    $resultado = $controlador->ctrlistar();
 ?>
 
 <table border="1">

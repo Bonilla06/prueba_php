@@ -3,11 +3,11 @@
     $controlador = new controladorUsuario();
 
     if(isset($_GET["id"])){
-        $registro = $controlador->consultar($_GET["id"]);
+        $registro = $controlador->ctrconsultar($_GET["id"]);
     }    
 
     if(isset($_POST["Eliminar"])){
-        $controlador->eliminar($_GET["id"]);
+        $controlador->ctreliminar($_GET["id"]);
         header("Location: index.php");
 
     }

@@ -10,19 +10,19 @@ class enrutador {
                 break;
 
             case 'crear':
-                include_once("vista/crear.php");
+                include_once("vista/usuarios.crear.php");
                 break;
 
             case 'consultar':
-                include_once("vista/consultar.php");
+                include_once("vista/usuarios.consultar.php");
                 break;
 
             case 'editar':
-                include_once("vista/editar.php");
+                include_once("vista/usuarios.editar.php");
                 break;
                 
             case 'eliminar':
-                include_once("vista/eliminar.php");
+                include_once("vista/usuarios.eliminar.php");
                 break;    
     
             default:

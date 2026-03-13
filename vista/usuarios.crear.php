@@ -32,7 +32,7 @@
         $controlador = new controladorUsuario();
         if (isset($_POST["enviarRegistro"])){
 
-            $resultado = $controlador->crear($_POST["Cedula"], $_POST["Nombre"], $_POST["Apellido"], $_POST["Contraseña"], $_POST["Correo"], $_POST["Direccion"], $_POST["Telefono"]);
+            $resultado = $controlador->ctrcrear($_POST["Cedula"], $_POST["Nombre"], $_POST["Apellido"], $_POST["Contraseña"], $_POST["Correo"], $_POST["Direccion"], $_POST["Telefono"]);
 
             if ($resultado){
              echo "Registro agregado exitosamente.";

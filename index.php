@@ -1,5 +1,6 @@
 <?php
-    include_once ("controlador/controlador.php");
+    include_once ("controlador/controlador.usuarios.php");
+    include_once ("modelos/modelo.usuarios.php");
     include_once ("controlador/enrutador.php");
 ?>
 
@@ -22,6 +23,7 @@
 </nav>
 
 <?php
+
     $enrutador = new Enrutador();
 
     if(isset($_GET['cargar'])){

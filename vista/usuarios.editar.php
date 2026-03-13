@@ -2,7 +2,7 @@
     $controlador = new controladorUsuario();
 
     if (isset($_GET["id"])) {
-        $registro = $controlador->consultar($_GET["id"]);
+        $registro = $controlador->ctrconsultar($_GET["id"]);
     }
 
     if (isset($_POST["actualizar"])) {
@@ -37,22 +37,22 @@
         <input type="text" name="Cedula" value="<?php echo $registro['cedula']; ?>" readonly><br>
 
         <label>Nombre</label><br>
-        <input type="text" name="Nombre" value="<?php echo $registro['nombre']; ?>" required><br>
+        <input type="text" name="Nombre" value="<?php echo $registro['nombre']; ?>" ><br>
 
         <label>Apellido</label><br>
-        <input type="text" name="Apellido" value="<?php echo $registro['apellido']; ?>" required><br>
+        <input type="text" name="Apellido" value="<?php echo $registro['apellido']; ?>" ><br>
 
         <label>Contraseña</label><br>
-        <input type="text" name="Contrasena" value="<?php echo $registro['contrasena']; ?>" required><br>
+        <input type="text" name="Contrasena" value="<?php echo $registro['contrasena']; ?>" ><br>
 
         <label>Correo Electrónico</label><br>
-        <input type="email" name="Correo" value="<?php echo $registro['correo']; ?>" required><br>
+        <input type="email" name="Correo" value="<?php echo $registro['correo']; ?>" ><br>
 
         <label>Dirección</label><br>
-        <input type="text" name="Direccion" value="<?php echo $registro['direccion']; ?>" required><br>
+        <input type="text" name="Direccion" value="<?php echo $registro['direccion']; ?>" ><br>
 
         <label>Teléfono</label><br>
-        <input type="text" name="Telefono" value="<?php echo $registro['telefono']; ?>" required><br>
+        <input type="text" name="Telefono" value="<?php echo $registro['telefono']; ?>" ><br>
 
         <br>
         <input type="submit" name="actualizar" value="Guardar Cambios">

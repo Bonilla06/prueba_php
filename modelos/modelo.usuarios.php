@@ -2,7 +2,7 @@
 
 include_once ("conexion.php");
 
-class Usuario {
+class usuario {
     private $id;
     private $nombre;  
     private $apellido;
@@ -17,18 +17,18 @@ class Usuario {
         $this->con = new conexion();
     }    
 
-    public function listar(){
+    public function mdllistar(){
         // Esta ya la tenías bien corregida
         $sql = "SELECT * FROM usuarios";
         $resultado = $this->con->consultaRetorno($sql);
         return $resultado;
     }
 
-    public function __set($atributo, $valor){
+    public function mdlset($atributo, $valor){
         $this->$atributo = $valor;
     }
 
-    public function crear(){
+    public function mdlcrear(){
         $sql2 = "SELECT * FROM usuarios WHERE cedula = '$this->cedula'";
         $resultado = $this->con->consultaRetorno($sql2);
         
@@ -45,7 +45,7 @@ class Usuario {
         }
     }
 
-    public function consultar(){
+    public function mdlconsultar(){
         $sql = "SELECT * FROM usuarios WHERE id = $this->id";
         $resultado = $this->con->consultaRetorno($sql);
         $registro= mysqli_fetch_assoc( $resultado );
@@ -63,13 +63,13 @@ class Usuario {
 
     }
 
-    public function eliminar(){
+    public function mdleliminar(){
     $sql = "DELETE FROM usuarios WHERE id = $this->id";
     $this->con->consultaSimple($sql);
 
     }
 
-    public function editar(){
+    public function mdleditar(){
         $sql = "UPDATE usuarios SET cedula='$this->cedula', nombre='$this->nombre', apellido='$this->apellido', contrasena='$this->contrasena', correo='$this->correo', direccion='$this->direccion', telefono='$this->telefono' WHERE id = $this->id";
         $this->con->consultaSimple($sql);
     }

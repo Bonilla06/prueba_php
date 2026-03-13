@@ -2,7 +2,7 @@
     $controlador = new controladorUsuario();
 
     if(isset($_GET["id"]))
-        $registro = $controlador->consultar($_GET["id"]);
+        $registro = $controlador->ctrconsultar($_GET["id"]);
 
 ?>
 
