@@ -8,7 +8,7 @@
 
     if(isset($_POST["Eliminar"])){
         $controlador->ctreliminar($_GET["id"]);
-        header("Location: index.php");
+        header("Location: usuarios.php");
 
     }
 

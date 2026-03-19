@@ -17,7 +17,7 @@
             $_POST["Telefono"]
         );
         
-        header("Location: index.php");
+        header("Location: usuarios.php");
         
     } 
 ?>

@@ -18,7 +18,7 @@ class usuario {
     }    
 
     public function mdllistar(){
-        // Esta ya la tenías bien corregida
+        
         $sql = "SELECT * FROM usuarios";
         $resultado = $this->con->consultaRetorno($sql);
         return $resultado;

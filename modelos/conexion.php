@@ -30,6 +30,8 @@
             return mysqli_query($this->con, $sql);
         }
 
+        
+
 
     } // Finalizacion de la clase conexion
 

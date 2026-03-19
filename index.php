@@ -13,27 +13,16 @@
 </head>
 <body>
 
-<h1>CRUD CON PHP Y POO EN MVC</h1>
+<h1>GESTION DE USUARIOS Y PRODUCTOS</h1>
 
 <nav>
     <ul>
-        <li><a href="index.php">Inicio</a></li>
-        <li><a href="?cargar=crear">Registrar</a></li>
+        <li><a href="usuarios.php">Usuarios</a></li>
+        <li><a href="productos.php">Productos</a></li>
     </ul>
 </nav>
 
-<?php
 
-    $enrutador = new Enrutador();
-
-    if(isset($_GET['cargar'])){
-    if ($enrutador->validarVista($_GET['cargar']) == "cargar") {
-        $enrutador->cargarVista($_GET['cargar']);
-    }
-    }else{
-    $enrutador->cargarVista("inicio");
-    }
-?>
 
 </body>
 </html>
